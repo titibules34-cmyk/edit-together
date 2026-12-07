@@ -14,3 +14,5 @@
 - [x] Office locations: add Fredericton, Canada office everywhere locations show
 
 - [x] Site icon: replace the default blob favicon with the Cyber Justice shield
+
+- [x] Site icon: brighten it — the near-black navy tile was too dark, so the mark now sits on the brand blue with a solid white scales glyph
